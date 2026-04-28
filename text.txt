@@ -1,1 +1,29 @@
-helloo i am antriksha
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Harmony - Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="form-box">
+    <h1>Harmony 🎵</h1>
+    <p>Create your account</p>
+
+    <input type="email" id="email" placeholder="Enter Email">
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="signup()">Sign Up</button>
+
+    <p class="switch">
+      Already have an account? 
+      <span onclick="signin()">Sign In</span>
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
